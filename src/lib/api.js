@@ -5,8 +5,9 @@
 // - Retries when the Render server is still waking up
 // ---------------------------------------------------------------
 
-// Set VITE_API_URL in .env (local) and in Render's Environment tab (live).
-const BASE_URL = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
+// Production variable: VITE_API_BASE_URL (e.g. https://intern-net-od5a.onrender.com/api/v1).
+// VITE_API_URL is still accepted for backwards compatibility with older .env files.
+const BASE_URL = (import.meta.env.VITE_API_BASE_URL || import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
 
 // Cookies are sent by default, because the login cookie needs them.
 // The backend must list your exact site URL in CORS and allow credentials.
@@ -59,7 +60,7 @@ function readableError(data, status) {
 
 export async function api(endpoint, options = {}) {
   if (!BASE_URL) {
-    console.error("VITE_API_URL is missing. Add it to .env (local) or Render's Environment tab (live), then rebuild.");
+    console.error("VITE_API_BASE_URL (or VITE_API_URL) is missing. Add it to .env (local) or Vercel's Environment tab (live), then rebuild.");
     throw new Error("The app isn't connected to its server yet. Please contact the BloomSpace team.");
   }
 
