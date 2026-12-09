@@ -1,0 +1,35 @@
+{
+ "current_week": 1,
+ "opens_at": "2026-11-23T00:00:00+01:00",
+ "tasks": [
+  {
+   "id": 1,
+   "week_no": 1,
+   "title": "Understand the programme",
+   "brief": "Write a one-page summary of what the programme does.",
+   "stars": 1,
+   "locked": false,
+   "deadline": "2026-11-30T00:00:00+01:00",
+   "deliverables": [
+    {
+     "name": "Programme overview one-pager",
+     "type": "file"
+    },
+    {
+     "name": "Stakeholder list",
+     "type": "tool"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "week_no": 2,
+   "title": "Clean and summarise the attendance sheet",
+   "brief": "Fix the errors, log every fix.",
+   "stars": 1,
+   "locked": true,
+   "deadline": "2026-12-07T00:00:00+01:00",
+   "deliverables": []
+  }
+ ]
+}

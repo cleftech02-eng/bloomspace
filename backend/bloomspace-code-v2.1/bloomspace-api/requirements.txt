@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg[binary]
+pydantic-settings
+pydantic[email]
+bcrypt
+pyjwt
+httpx
+google-auth
+requests
+pytest

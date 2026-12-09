@@ -1,0 +1,35 @@
+/* Design tokens: the designers' values live here. Change a value once, the whole app updates. */
+:root {
+  --color-brand: #7c3aed;  --color-brand-light: #f5f3ff;  --color-text: #111827;
+  --color-muted: #6b7280;  --color-border: #e5e7eb;       --color-star: #fbbf24;
+  --radius-card: 16px;
+  --space-1: 4px;  --space-2: 8px;  --space-3: 16px;  --space-4: 24px;
+  --font-body: system-ui, sans-serif;
+}
+body { margin: 0; font-family: var(--font-body); color: var(--color-text);
+       background: var(--color-brand-light); }
+.card { background: white; border: 1px solid var(--color-border); border-radius: var(--radius-card);
+        padding: var(--space-4); margin-bottom: var(--space-3); }
+.btn { background: var(--color-brand); color: white; border: 0; border-radius: 10px;
+       padding: var(--space-2) var(--space-3); cursor: pointer; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Added for the task workspace (designers: change these values, not the components) */
+:root { --color-success: #16a34a; --color-error: #dc2626; --color-warning: #d97706; }
+.btn-secondary { background: white; color: var(--color-brand); border: 1px solid var(--color-brand); }
+.btn-danger { background: var(--color-error); }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+  background: var(--color-border); color: var(--color-text); }
+.badge-success { background: #dcfce7; color: #166534; }
+.badge-error { background: #fee2e2; color: #991b1b; }
+.badge-warning { background: #fef3c7; color: #92400e; }
+.badge-brand { background: var(--color-brand-light); color: var(--color-brand); }
+.field { display: block; margin-bottom: var(--space-3); }
+.field input, .field textarea { display: block; width: 100%; box-sizing: border-box; padding: var(--space-2);
+  border: 1px solid var(--color-border); border-radius: 8px; font: inherit; }
+.field.has-error input, .field.has-error textarea { border-color: var(--color-error); }
+.modal-backdrop { position: fixed; inset: 0; background: rgba(17,24,39,.5); display: grid; place-items: center; }
+.modal { background: white; border-radius: var(--radius-card); padding: var(--space-4); max-width: 420px; width: 90%; }
+.tabs { display: flex; gap: var(--space-2); border-bottom: 1px solid var(--color-border); margin-bottom: var(--space-3); }
+.tab { background: none; border: 0; padding: var(--space-2) var(--space-3); cursor: pointer; color: var(--color-muted); }
+.tab[aria-selected="true"] { color: var(--color-brand); border-bottom: 2px solid var(--color-brand); }
