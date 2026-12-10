@@ -1,8 +1,0 @@
-{
- "id": "demo",
- "full_name": "Demo Student",
- "email": "demo@example.com",
- "track": "programme_coordinator",
- "reliability": 100,
- "reliability_stars": 5.0
-}
